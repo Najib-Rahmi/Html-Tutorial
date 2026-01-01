@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Tags Tutorial</title>
+    <link rel="stylesheet" href="html_tutorial.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Complete HTML Tags Reference</h1>
+      <p>
+        Learn all HTML tags, their attributes, values, and usage with examples.
+      </p>
+      <input type="text" id="search" placeholder="Search for tags..." />
+    </header>
+    <main id="tags-container">
+      <!-- ========== DOCUMENT STRUCTURE ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">📄 Document Structure</h2>
+        <div class="tag-card">
+          <h3>Document Structure Tags</h3>
+          <p>Tags for structuring the HTML document.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;html&gt; - Root element
+                <ul>
+                  <li><strong>lang</strong>: Document language code</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;head&gt; - Metadata container
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;title&gt; - Page title
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;meta&gt; - Metadata
+                <ul>
+                  <li><strong>charset</strong>: Character encoding</li>
+                  <li><strong>name</strong>: Metadata name (description, keywords, etc.)</li>
+                  <li><strong>content</strong>: Metadata value</li>
+                  <li><strong>http-equiv</strong>: HTTP header equivalent</li>
+                </ul>
+              </li>
+              <li>&lt;link&gt; - External resources
+                <ul>
+                  <li><strong>rel</strong>: Relationship type (stylesheet, icon, etc.)</li>
+                  <li><strong>href</strong>: Resource URL</li>
+                  <li><strong>type</strong>: Resource MIME type</li>
+                  <li><strong>media</strong>: Media query for stylesheets</li>
+                </ul>
+              </li>
+              <li>&lt;style&gt; - Internal CSS
+                <ul>
+                  <li><strong>type</strong>: MIME type (usually "text/css")</li>
+                  <li><strong>media</strong>: Media query for styles</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;base&gt; - Base URL
+                <ul>
+                  <li><strong>href</strong>: Base URL for relative links</li>
+                  <li><strong>target</strong>: Default target for links</li>
+                </ul>
+              </li>
+              <li>&lt;script&gt; - JavaScript
+                <ul>
+                  <li><strong>src</strong>: External script URL</li>
+                  <li><strong>type</strong>: Script MIME type</li>
+                  <li><strong>async</strong>: Load asynchronously</li>
+                  <li><strong>defer</strong>: Execute after parsing</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;body&gt; - Page content
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="description" content="A sample webpage"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;base href="https://example.com/"&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+    &lt;style&gt;
+      body { font-family: Arial, sans-serif; }
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+    &lt;a href="about.html"&gt;About&lt;/a&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output"><h1>Hello World</h1></div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== HEADINGS ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">📌 Headings</h2>
+        <div class="tag-card">
+          <h3>&lt;h1&gt; to &lt;h6&gt;</h3>
+          <p>Defines headings, h1 is the most important, h6 the least.</p>
+          <details>
+            <summary>Tags & Attributes</summary>
+            <ul>
+              <li>&lt;h1&gt; - Main heading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;h2&gt; - Subheading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;h3&gt; - Level 3 heading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;h4&gt; - Level 4 heading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;h5&gt; - Level 5 heading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;h6&gt; - Level 6 heading
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt;Subheading&lt;/h2&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <h1>Main Heading</h1>
+              <h2>Subheading</h2>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== TEXT FORMATTING ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">✏️ Text Formatting</h2>
+        <div class="tag-card">
+          <h3>Text Formatting Tags</h3>
+          <p>Tags for formatting text content.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;strong&gt;</li>
+              <li>&lt;em&gt;</li>
+              <li>&lt;b&gt;</li>
+              <li>&lt;i&gt;</li>
+              <li>&lt;u&gt;</li>
+              <li>&lt;mark&gt;</li>
+              <li>&lt;small&gt;</li>
+              <li>&lt;sub&gt;</li>
+              <li>&lt;sup&gt;</li>
+              <li>&lt;code&gt;</li>
+              <li>&lt;kbd&gt;</li>
+              <li>&lt;s&gt;</li>
+              <li>&lt;pre&gt; – Preformatted text</li>
+              <li>&lt;p&gt; – Paragraph</li>
+              <li>&lt;br&gt; – Line break</li>
+              <li>&lt;hr&gt; – Horizontal line</li>
+              <li>&lt;blockquote&gt; – Quoted block</li>
+              <li>&lt;address&gt; – Contact info</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;p&gt;This is a &lt;strong&gt;important&lt;/strong&gt; paragraph with &lt;em&gt;emphasized&lt;/em&gt; text.&lt;/p&gt;
+
+&lt;p&gt;Formatted text: &lt;b&gt;bold&lt;/b&gt;, &lt;i&gt;italic&lt;/i&gt;, &lt;u&gt;underlined&lt;/u&gt;, &lt;mark&gt;highlighted&lt;/mark&gt;, &lt;small&gt;small&lt;/small&gt;.&lt;/p&gt;
+
+&lt;p&gt;Subscript: H&lt;sub&gt;2&lt;/sub&gt;O, Superscript: E=mc&lt;sup&gt;2&lt;/sup&gt;&lt;/p&gt;
+
+&lt;p&gt;Code: &lt;code&gt;console.log('Hello')&lt;/code&gt;, Keyboard: &lt;kbd&gt;Ctrl+C&lt;/kbd&gt;, &lt;s&gt;strikethrough&lt;/s&gt;&lt;/p&gt;
+
+&lt;pre&gt;Preformatted text
+  preserves    spacing
+    and line breaks&lt;/pre&gt;
+
+&lt;blockquote&gt;
+  This is a quoted block of text.
+  It can span multiple lines.
+&lt;/blockquote&gt;
+
+&lt;address&gt;
+  John Doe&lt;br&gt;
+  123 Main Street&lt;br&gt;
+  Anytown, USA 12345
+&lt;/address&gt;
+
+&lt;hr&gt;
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <p>This is a <strong>important</strong> paragraph with <em>emphasized</em> text.</p>
+
+              <p>Formatted text: <b>bold</b>, <i>italic</i>, <u>underlined</u>, <mark>highlighted</mark>, <small>small</small>.</p>
+
+              <p>Subscript: H<sub>2</sub>O, Superscript: E=mc<sup>2</sup></p>
+
+              <p>Code: <code>console.log('Hello')</code>, Keyboard: <kbd>Ctrl+C</kbd>, <s>strikethrough</s></p>
+
+              <pre>Preformatted text
+  preserves    spacing
+    and line breaks</pre>
+
+              <blockquote>
+                This is a quoted block of text.
+                It can span multiple lines.
+              </blockquote>
+
+              <address>
+                John Doe<br>
+                123 Main Street<br>
+                Anytown, USA 12345
+              </address>
+
+              <hr>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== LINKS ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">🔗 Links</h2>
+        <div class="tag-card">
+          <h3>&lt;a&gt;</h3>
+          <p>Defines a hyperlink.</p>
+          <details>
+            <summary>Attributes</summary>
+            <ul>
+              <li><strong>href</strong>: URL of the link</li>
+              <li><strong>target</strong>: Where to open ("_blank", "_self")</li>
+              <li><strong>download</strong>: Downloads the resource</li>
+              <li><strong>rel</strong>: Relationship to the linked document</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;a href="https://example.com" target="_blank"&gt;Visit Example&lt;/a&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output"><a href="https://example.com" target="_blank">Visit Example</a></div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== LISTS ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">📋 Lists</h2>
+        <div class="tag-card">
+          <h3>Lists Tags</h3>
+          <p>Tags for creating lists.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;ul&gt; - Unordered list
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;ol&gt; - Ordered list
+                <ul>
+                  <li><strong>start</strong>: Starting number</li>
+                  <li><strong>type</strong>: Numbering style ("1", "A", "a", "I", "i")</li>
+                  <li><strong>reversed</strong>: Reverse numbering</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;li&gt; - List item
+                <ul>
+                  <li><strong>value</strong>: Custom numbering value</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;dl&gt; - Description list
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;dt&gt; - Description term
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;dd&gt; - Description definition
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+&lt;/ol&gt;
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;HyperText Markup Language&lt;/dd&gt;
+  &lt;dt&gt;CSS&lt;/dt&gt;
+  &lt;dd&gt;Cascading Style Sheets&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <ul>
+                <li>Item 1</li>
+                <li>Item 2</li>
+              </ul>
+              <ol>
+                <li>First</li>
+                <li>Second</li>
+              </ol>
+              <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets</dd>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== TABLES ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">📊 Tables</h2>
+        <div class="tag-card">
+          <h3>Tables Tags</h3>
+          <p>Tags for creating tables.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;table&gt; - Table container
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;caption&gt; - Table title
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;thead&gt; - Table header section
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;tbody&gt; - Table body section
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;tfoot&gt; - Table footer section
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;tr&gt; - Table row
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;th&gt; - Header cell
+                <ul>
+                  <li><strong>colspan</strong>: Number of columns to span</li>
+                  <li><strong>rowspan</strong>: Number of rows to span</li>
+                  <li><strong>scope</strong>: Association ("row", "col", "rowgroup", "colgroup")</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;td&gt; - Data cell
+                <ul>
+                  <li><strong>colspan</strong>: Number of columns to span</li>
+                  <li><strong>rowspan</strong>: Number of rows to span</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;table&gt;
+  &lt;caption&gt;Product Inventory&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Product&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;th&gt;Quantity&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Apple&lt;/td&gt;&lt;td&gt;$1.00&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;Banana&lt;/td&gt;&lt;td&gt;$0.50&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+  &lt;tfoot&gt;
+    &lt;tr&gt;&lt;td colspan="2"&gt;Total&lt;/td&gt;&lt;td&gt;$20.00&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <table>
+                <caption>
+                  Product Inventory
+                </caption>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Apple</td>
+                    <td>$1.00</td>
+                    <td>10</td>
+                  </tr>
+                  <tr>
+                    <td>Banana</td>
+                    <td>$0.50</td>
+                    <td>20</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="2">Total</td>
+                    <td>$20.00</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== FORMS ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">📝 Forms</h2>
+        <div class="tag-card">
+          <h3>Forms Tags</h3>
+          <p>Tags for creating forms.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;form&gt; - Form container
+                <ul>
+                  <li><strong>action</strong>: URL to submit form data</li>
+                  <li><strong>method</strong>: HTTP method ("get", "post")</li>
+                  <li><strong>enctype</strong>: Encoding type for form data</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;input&gt; - Input field
+                <ul>
+                  <li><strong>type</strong>: Input type ("text", "password", "email", etc.)</li>
+                  <li><strong>name</strong>: Field name for form submission</li>
+                  <li><strong>value</strong>: Default value</li>
+                  <li><strong>placeholder</strong>: Hint text</li>
+                  <li><strong>required</strong>: Makes field mandatory</li>
+                  <li><strong>disabled</strong>: Disables the input</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;textarea&gt; - Multi-line input
+                <ul>
+                  <li><strong>name</strong>: Field name for form submission</li>
+                  <li><strong>rows</strong>: Number of visible rows</li>
+                  <li><strong>cols</strong>: Number of visible columns</li>
+                  <li><strong>placeholder</strong>: Hint text</li>
+                  <li><strong>required</strong>: Makes field mandatory</li>
+                  <li><strong>disabled</strong>: Disables the textarea</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;button&gt; - Button
+                <ul>
+                  <li><strong>type</strong>: Button type ("submit", "reset", "button")</li>
+                  <li><strong>name</strong>: Button name</li>
+                  <li><strong>value</strong>: Button value</li>
+                  <li><strong>disabled</strong>: Disables the button</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;label&gt; - Input label
+                <ul>
+                  <li><strong>for</strong>: ID of associated form control</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;select&gt; - Dropdown
+                <ul>
+                  <li><strong>name</strong>: Field name for form submission</li>
+                  <li><strong>multiple</strong>: Allow multiple selections</li>
+                  <li><strong>size</strong>: Number of visible options</li>
+                  <li><strong>required</strong>: Makes selection mandatory</li>
+                  <li><strong>disabled</strong>: Disables the select</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;option&gt; - Dropdown option
+                <ul>
+                  <li><strong>value</strong>: Value submitted with form</li>
+                  <li><strong>selected</strong>: Pre-selects the option</li>
+                  <li><strong>disabled</strong>: Disables the option</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;optgroup&gt; - Option group
+                <ul>
+                  <li><strong>label</strong>: Group label text</li>
+                  <li><strong>disabled</strong>: Disables the group</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;fieldset&gt; - Group fields
+                <ul>
+                  <li><strong>disabled</strong>: Disables all controls in group</li>
+                  <li><strong>name</strong>: Group name</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;legend&gt; - Fieldset title
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;datalist&gt; - Input suggestions
+                <ul>
+                  <li><strong>id</strong>: ID referenced by input's list attribute</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;output&gt; - Result output
+                <ul>
+                  <li><strong>name</strong>: Output name</li>
+                  <li><strong>for</strong>: IDs of elements that contribute to result</li>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;fieldset&gt;
+    &lt;legend&gt;Personal Information&lt;/legend&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" list="names"&gt;
+    &lt;datalist id="names"&gt;
+      &lt;option value="John"&gt;
+      &lt;option value="Jane"&gt;
+      &lt;option value="Bob"&gt;
+    &lt;/datalist&gt;
+    &lt;br&gt;&lt;br&gt;
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message" rows="3"&gt;&lt;/textarea&gt;
+  &lt;/fieldset&gt;
+  &lt;br&gt;
+  &lt;label for="country"&gt;Country:&lt;/label&gt;
+  &lt;select id="country" name="country"&gt;
+    &lt;optgroup label="North America"&gt;
+      &lt;option value="us"&gt;United States&lt;/option&gt;
+      &lt;option value="ca"&gt;Canada&lt;/option&gt;
+    &lt;/optgroup&gt;
+    &lt;optgroup label="Europe"&gt;
+      &lt;option value="uk"&gt;United Kingdom&lt;/option&gt;
+      &lt;option value="de"&gt;Germany&lt;/option&gt;
+    &lt;/optgroup&gt;
+  &lt;/select&gt;
+  &lt;br&gt;&lt;br&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+  &lt;output name="result"&gt;&lt;/output&gt;
+&lt;/form&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <form action="/submit" method="post">
+                <fieldset>
+                  <legend>Personal Information</legend>
+                  <label for="name">Name:</label>
+                  <input type="text" id="name" name="name" list="names" />
+                  <datalist id="names">
+                    <option value="John"></option>
+                    <option value="Jane"></option>
+                    <option value="Bob"></option>
+                  </datalist>
+
+                  <br /><br />
+                  <label for="message">Message:</label>
+                  <textarea id="message" name="message" rows="3"></textarea>
+                </fieldset>
+                <br />
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                  <optgroup label="North America">
+                    <option value="us">United States</option>
+                    <option value="ca">Canada</option>
+                  </optgroup>
+                  <optgroup label="Europe">
+                    <option value="uk">United Kingdom</option>
+                    <option value="de">Germany</option>
+                  </optgroup>
+                </select>
+                <br /><br />
+                <button type="submit">Submit</button>
+                <output name="result"></output>
+              </form>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== MEDIA ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">🎬 Media</h2>
+        <div class="tag-card">
+          <h3>Media Tags</h3>
+          <p>Tags for embedding media.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;img&gt;
+                <ul>
+                  <li><strong>src</strong>: URL of the image file</li>
+                  <li><strong>alt</strong>: Alternative text for accessibility</li>
+                  <li><strong>width/height</strong>: Image dimensions</li>
+                  <li><strong>loading</strong>: Lazy loading ("lazy", "eager")</li>
+                </ul>
+              </li>
+              <li>&lt;video&gt;
+                <ul>
+                  <li><strong>src</strong>: URL of the video file</li>
+                  <li><strong>poster</strong>: Image to show before video plays</li>
+                  <li><strong>controls</strong>: Show playback controls</li>
+                  <li><strong>autoplay</strong>: Auto-play video</li>
+                  <li><strong>loop</strong>: Loop video when finished</li>
+                  <li><strong>muted</strong>: Start muted</li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;img src="img.png" alt="Description"&gt;
+&lt;video src="video.mp4" poster="test.png" controls&gt;&lt;/video&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>                
+            <div class="output">
+              <img src="img.png" alt="Description" />
+              <video src="video.mp4" type="video/mp4" poster="test.png" controls>
+              </video>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== SEMANTIC HTML5 ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">🏷️ Semantic HTML5</h2>
+        <div class="tag-card">
+          <h3>Semantic HTML5 Tags</h3>
+          <p>Tags for semantic structure.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;header&gt; - Page or section header
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;nav&gt; - Navigation links
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;main&gt; - Main content
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;section&gt; - Thematic section
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;article&gt; - Independent content
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;aside&gt; - Sidebar content
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;footer&gt; - Page or section footer
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+              <li>&lt;div&gt; - Generic block container
+                <ul>
+                  <li><a href="#global-attributes">All global attributes</a></li>
+                </ul>
+              </li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;header&gt;&lt;h1&gt;Website Title&lt;/h1&gt;&lt;/header&gt;
+&lt;nav&gt;&lt;a href="#"&gt;Home&lt;/a&gt; &lt;a href="#"&gt;About&lt;/a&gt;&lt;/nav&gt;
+&lt;main&gt;
+  &lt;section&gt;&lt;h2&gt;Main Section&lt;/h2&gt;&lt;p&gt;Content here&lt;/p&gt;&lt;/section&gt;
+  &lt;article&gt;&lt;h3&gt;Article Title&lt;/h3&gt;&lt;p&gt;Article content&lt;/p&gt;&lt;/article&gt;
+&lt;/main&gt;
+&lt;aside&gt;&lt;p&gt;Sidebar content&lt;/p&gt;&lt;/aside&gt;
+&lt;footer&gt;&copy; 2025 Company&lt;/footer&gt;
+
+&lt;!-- Compare with generic div --&gt;
+&lt;div&gt;Generic container&lt;/div&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <header><h1>Website Title</h1></header>
+              <nav><a href="#">Home</a> <a href="#">About</a></nav>
+              <main>
+                <section><h2>Main Section</h2><p>Content here</p></section>
+                <article><h3>Article Title</h3><p>Article content</p></article>
+              </main>
+              <aside><p>Sidebar content</p></aside>
+              <footer>&copy; 2025 Company</footer>
+
+              <!-- Compare with generic div -->
+              <div>Generic container</div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== OTHER ELEMENTS ========== -->
+      <section class="tag-section">
+        <h2 class="section-title">🔧 Other Elements</h2>
+        <div class="tag-card">
+          <h3>Other Elements Tags</h3>
+          <p>General purpose elements.</p>
+          <details>
+            <summary>Tags</summary>
+            <ul>
+              <li>&lt;div&gt;</li>
+              <li>&lt;span&gt;</li>
+              <li>&lt;iframe&gt; – Embed another page</li>
+              <li>&lt;details&gt; – Expandable content</li>
+              <li>&lt;summary&gt; – Details title</li>
+              <li>&lt;template&gt; – Hidden HTML template</li>
+              <li>&lt;dialog&gt; – Dialog box</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Example</summary>
+            <pre><code>&lt;div&gt;Block content&lt;/div&gt;
+&lt;span&gt;Inline text&lt;/span&gt;
+
+&lt;iframe src="https://example.com" width="300" height="200" title="Embedded page"&gt;&lt;/iframe&gt;
+
+&lt;details&gt;
+  &lt;summary&gt;Click to expand&lt;/summary&gt;
+  &lt;p&gt;This content is hidden by default and can be revealed by clicking the summary.&lt;/p&gt;
+&lt;/details&gt;
+
+&lt;template id="myTemplate"&gt;
+  &lt;p&gt;This content is not rendered until cloned by JavaScript.&lt;/p&gt;
+&lt;/template&gt;
+
+&lt;dialog id="myDialog"&gt;
+  &lt;p&gt;This is a dialog box.&lt;/p&gt;
+  &lt;button onclick="this.closest('dialog').close()"&gt;Close&lt;/button&gt;
+&lt;/dialog&gt;
+&lt;button onclick="document.getElementById('myDialog').showModal()"&gt;Open Dialog&lt;/button&gt;</code></pre>
+          </details>
+          <details>
+            <summary>Output</summary>
+            <div class="output">
+              <div>Block content</div>
+              <span>Inline text</span>
+
+              <iframe src="https://example.com" width="300" height="200" title="Embedded page"></iframe>
+
+              <details>
+                <summary>Click to expand</summary>
+                <p>This content is hidden by default and can be revealed by clicking the summary.</p>
+              </details>
+
+              <template id="myTemplate">
+                <p>This content is not rendered until cloned by JavaScript.</p>
+              </template>
+
+              <dialog id="myDialog">
+                <p>This is a dialog box.</p>
+                <button onclick="this.closest('dialog').close()">Close</button>
+              </dialog>
+              <button onclick="document.getElementById('myDialog').showModal()">Open Dialog</button>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ========== GLOBAL ATTRIBUTES ========== -->
+      <section id="global-attributes" class="tag-section">
+        <h2 class="section-title">🌍 Global Attributes</h2>
+        <div class="tag-card global-attributes-card">
+          <h3>Global Attributes Overview</h3>
+          <p>
+            Global attributes are attributes that can be used on
+            <strong>any HTML element</strong>. They provide common functionality
+            like styling, identification, and accessibility features.
+          </p>
+
+          <details>
+            <summary>📋 Complete List of Global Attributes</summary>
+            <div class="attributes-grid">
+              <div class="attribute-item">
+                <h4><code>id</code></h4>
+                <p>
+                  Unique identifier for the element. Used for CSS styling and
+                  JavaScript selection.
+                </p>
+                <small>Example: <code>id="header"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>class</code></h4>
+                <p>
+                  Space-separated list of CSS classes. Used for styling multiple
+                  elements.
+                </p>
+                <small>Example: <code>class="btn btn-primary"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>style</code></h4>
+                <p>Inline CSS styles for the element.</p>
+                <small
+                  >Example:
+                  <code>style="color: red; font-size: 14px;"</code></small
+                >
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>title</code></h4>
+                <p>Additional information shown on hover (tooltip).</p>
+                <small
+                  >Example: <code>title="Click to submit form"</code></small
+                >
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>lang</code></h4>
+                <p>Language of the element's content.</p>
+                <small
+                  >Example: <code>lang="en"</code> or
+                  <code>lang="fr"</code></small
+                >
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>dir</code></h4>
+                <p>
+                  Text direction. Values: "ltr" (left-to-right), "rtl"
+                  (right-to-left).
+                </p>
+                <small>Example: <code>dir="rtl"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>tabindex</code></h4>
+                <p>
+                  Tab order for keyboard navigation. Values: number or -1 to
+                  remove from tab order.
+                </p>
+                <small>Example: <code>tabindex="1"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>accesskey</code></h4>
+                <p>Keyboard shortcut to focus the element.</p>
+                <small>Example: <code>accesskey="s"</code> (Alt+S)</small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>contenteditable</code></h4>
+                <p>
+                  Makes the element's content editable. Values: "true" or
+                  "false".
+                </p>
+                <small>Example: <code>contenteditable="true"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>draggable</code></h4>
+                <p>
+                  Whether the element can be dragged. Values: "true" or "false".
+                </p>
+                <small>Example: <code>draggable="true"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>hidden</code></h4>
+                <p>
+                  Hides the element from display (equivalent to display: none).
+                </p>
+                <small>Example: <code>hidden</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>spellcheck</code></h4>
+                <p>Enables spell checking. Values: "true" or "false".</p>
+                <small>Example: <code>spellcheck="true"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>translate</code></h4>
+                <p>
+                  Whether content should be translated. Values: "yes" or "no".
+                </p>
+                <small>Example: <code>translate="no"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>data-*</code></h4>
+                <p>Custom data attributes for storing extra information.</p>
+                <small>Example: <code>data-user-id="123"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>role</code></h4>
+                <p>ARIA role for accessibility.</p>
+                <small>Example: <code>role="button"</code></small>
+              </div>
+
+              <div class="attribute-item">
+                <h4><code>aria-*</code></h4>
+                <p>ARIA attributes for accessibility.</p>
+                <small>Example: <code>aria-label="Close"</code></small>
+              </div>
+            </div>
+          </details>
+
+          <details>
+            <summary>💡 Usage Examples</summary>
+            <pre><code>&lt;div id="main-content" class="container" style="padding: 20px;" title="Main content area"&gt;
+  &lt;p lang="en" contenteditable="true"&gt;This paragraph is editable.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;button tabindex="1" accesskey="s" aria-label="Save document"&gt;
+  Save
+&lt;/button&gt;</code></pre>
+          </details>
+        </div>
+      </section>
+
+      <!-- Add more tags as needed -->
+    </main>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2026 HTML Tutorial. Created for learning purposes.</p>
+        <div class="contact-info">
+          <p>
+            <strong>Contact:</strong>
+            <a
+              href="https://github.com/Najib-Rahmi"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            |
+            <a
+              href="https://www.linkedin.com/in/rehminajib"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            |
+            <a href="mailto:najib.rahmi.dev@gmail.com">
+              <i class="fas fa-envelope"></i> Email
+            </a>
+            |
+            <a href="tel:+21624583312">
+              <i class="fas fa-phone"></i> +216 24 583 312
+            </a>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="html_tutorial.js"></script>
+  </body>
+</html>
