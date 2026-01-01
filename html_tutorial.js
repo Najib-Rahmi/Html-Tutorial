@@ -5,9 +5,14 @@ document.addEventListener("DOMContentLoaded", function () {
   searchInput.addEventListener("input", function () {
     const query = searchInput.value.toLowerCase();
     tagCards.forEach((card) => {
-      const tagName = card.querySelector("h3").textContent.toLowerCase();
-      const description = card.querySelector("p").textContent.toLowerCase();
-      if (tagName.includes(query) || description.includes(query)) {
+      const lis = card.querySelectorAll("li");
+      let hasMatch = false;
+      lis.forEach((li) => {
+        if (li.textContent.toLowerCase().includes(query)) {
+          hasMatch = true;
+        }
+      });
+      if (hasMatch) {
         card.style.display = "block";
       } else {
         card.style.display = "none";
